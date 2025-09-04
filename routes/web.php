@@ -15,3 +15,5 @@ Route::post('/contact/store', [PortfolioController::class, 'storeMessage'])->nam
 
 // Admin route untuk melihat pesan
 Route::get('/admin/messages', [PortfolioController::class, 'viewMessages'])->name('admin.messages');
+
+Route::delete('/messages/{id}', [PortfolioController::class, 'deleteMessage'])->name('messages.delete');

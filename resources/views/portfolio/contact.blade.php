@@ -63,7 +63,7 @@ function sendToWhatsApp(event) {
                                `Terima kasih!`;
         
         // Ganti dengan nomor WhatsApp Anda (tanpa tanda +)
-        const phoneNumber = '6285831302629'; // Ganti dengan nomor Anda
+        const phoneNumber = '6285783831410'; // Ganti dengan nomor Anda
         const whatsappURL = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
         
         window.open(whatsappURL, '_blank');

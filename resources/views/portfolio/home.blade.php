@@ -20,7 +20,7 @@
     
     <div style="margin-top: 4rem;">
         <div style="width: 200px; height: 200px; margin: 0 auto; border-radius: 50%; overflow: hidden; border: 4px solid #007acc;">
-            <img src="images/hai.jpg" alt="Rohid Arkan" style="width: 100%; height: 100%; object-fit: cover;">
+            <img src="images/kontak.png" alt="Rohid Arkan" style="width: 100%; height: 100%; object-fit: cover;">
         </div>
     </div>
 </div>

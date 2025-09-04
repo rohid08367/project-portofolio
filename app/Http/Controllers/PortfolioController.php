@@ -98,4 +98,14 @@ class PortfolioController extends Controller
             'messages' => $messages
         ]);
     }
+
+    public function deleteMessage($id)
+    {
+    $message = Message::findOrFail($id);
+    $message->delete();
+
+    return redirect()->route('admin.messages')->with('success', 'Pesan berhasil dihapus!');
+
+    }
+
 }

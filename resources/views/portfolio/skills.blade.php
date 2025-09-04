@@ -10,7 +10,6 @@
             <ul style="list-style: none; padding: 0;">
                 <li style="margin-bottom: 0.5rem;">• Laravel</li>
                 <li style="margin-bottom: 0.5rem;">• HTML & CSS</li>
-                <li style="margin-bottom: 0.5rem;">• JavaScript</li>
                 <li style="margin-bottom: 0.5rem;">• Bootstrap</li>
                 <li style="margin-bottom: 0.5rem;">NB:Pemula</li>
             </ul>
